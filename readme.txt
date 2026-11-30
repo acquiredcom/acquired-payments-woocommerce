@@ -64,7 +64,7 @@ Our UK-based support team is available to help you. [Contact support](https://ww
 
 == Changelog ==
 
-= 2.2.0 - YYYY/MM/DD =
+= 2.2.0 - 2026/11/30 =
 * Feature: Confirm order payments with the Acquired.com API when a redirect can't be verified with the signing key (missing, inactive or wrong key), instead of failing the order. An admin notice explains the signing key issue.
 * Tweak: Clearer notice for invalid API credentials, including the reminder to whitelist the server IP address in the Acquired Hub.
 * Tweak: Remove Pay by Bank from the default gateway description.

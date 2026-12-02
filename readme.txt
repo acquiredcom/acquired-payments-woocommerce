@@ -1,4 +1,4 @@
-=== Acquired.com for WooCommerce ===
+=== Acquired for WooCommerce ===
 Contributors: acquired
 Tags: acquired, acquired payment, payments, gateway, payment gateway, credit card, card
 Requires at least: 7.0

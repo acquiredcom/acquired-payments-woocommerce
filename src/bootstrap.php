@@ -34,7 +34,7 @@ use function AcquiredComForWooCommerce\Dependencies\DI\autowire;
 
 defined( 'ABSPATH' ) || exit; // Exit if accessed directly.
 
-require_once __DIR__ . '/Dependencies/DI/functions.php'; // The scoped dependencies autoloader doesn't load PHP-DI's functions file.
+require_once dirname( __DIR__ ) . '/vendor-scoped/DI/functions.php'; // The scoped dependencies autoloader doesn't load PHP-DI's functions file.
 
 /**
  * Initialize the container.

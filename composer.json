@@ -12,10 +12,7 @@
   "autoload": {
     "psr-4": {
       "AcquiredComForWooCommerce\\": "src/"
-    },
-    "exclude-from-classmap": [
-      "src/Dependencies/"
-    ]
+    }
   },
   "autoload-dev": {
     "psr-4": {
@@ -76,8 +73,8 @@
   "extra": {
     "mozart": {
       "dep_namespace": "AcquiredComForWooCommerce\\Dependencies\\",
-      "dep_directory": "/src/Dependencies/",
-      "classmap_directory": "/src/Dependencies/classes/",
+      "dep_directory": "/vendor-scoped/",
+      "classmap_directory": "/vendor-scoped/classes/",
       "packages": [
         "guzzlehttp/guzzle",
         "php-di/php-di"

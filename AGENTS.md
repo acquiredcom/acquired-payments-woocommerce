@@ -57,8 +57,8 @@ CI (`.github/workflows/lint-and-test.yml`) runs JS lint, PHP lint and PHP tests 
 
 ## Scoped dependencies
 
-- Mozart scopes Guzzle and PHP-DI (and their dependencies) into `src/Dependencies/` under `AcquiredComForWooCommerce\Dependencies\`. The `scope-dependencies` Composer script runs on `composer install` and `composer update`: it installs `tools/mozart/`, runs Mozart, then `composer dump-autoload`.
-- `src/Dependencies/` is generated and gitignored. Don't edit it. It's excluded from PHPCS, PHPStan analysis and the test-per-class rule.
+- Mozart scopes Guzzle and PHP-DI (and their dependencies) into `vendor-scoped/` under `AcquiredComForWooCommerce\Dependencies\`. The `scope-dependencies` Composer script runs on `composer install` and `composer update`: it installs `tools/mozart/`, runs Mozart, then `composer dump-autoload`.
+- `vendor-scoped/` is generated and gitignored. Don't edit it. It's excluded from PHPCS. The plugin, PHPStan and the tests load `vendor-scoped/autoload.php` after `vendor/autoload.php`.
 - Import dependencies by their scoped namespace: `use AcquiredComForWooCommerce\Dependencies\GuzzleHttp\Client;`.
 - Mozart lives in its own Composer project, `tools/mozart/`, never in the plugin's `composer.json` (not even `require-dev`) or as a global install. Update it with `composer --working-dir=tools/mozart update` and commit its lock file. `tools/` is in `.distignore`, the `zip -x` list and `phpcs.xml`.
 - `tools/mozart/patches/mozart-windows-files.patch` fixes a Mozart 1.2.3 bug that skips function files on Windows. composer-patches applies it on install (it needs Git). Remove it once a Mozart release fixes the bug.

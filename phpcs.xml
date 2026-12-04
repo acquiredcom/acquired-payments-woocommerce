@@ -2,7 +2,7 @@
 <ruleset name="Acquired.com for WooCommerce">
   <!-- Exclude paths and patterns. -->
   <exclude-pattern>/vendor/*</exclude-pattern>
-  <exclude-pattern>/src/Dependencies/*</exclude-pattern>
+  <exclude-pattern>/vendor-scoped/*</exclude-pattern>
   <exclude-pattern>/stubs/*</exclude-pattern>
   <exclude-pattern>/tools/*</exclude-pattern>
   <exclude-pattern>/node_modules/*</exclude-pattern>

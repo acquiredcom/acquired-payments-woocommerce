@@ -23,7 +23,7 @@ npx mix
 
 ### Scoped dependencies
 
-Guzzle and PHP-DI are scoped with [Mozart](https://github.com/coenjacobs/mozart) so they can't conflict with other plugins that bundle different versions. `composer install` and `composer update` install Mozart and run it. Mozart writes the scoped code to `src/Dependencies/` under the `AcquiredComForWooCommerce\Dependencies\` namespace. The folder is generated, so don't edit or commit it.
+Guzzle and PHP-DI are scoped with [Mozart](https://github.com/coenjacobs/mozart) so they can't conflict with other plugins that bundle different versions. `composer install` and `composer update` install Mozart and run it. Mozart writes the scoped code to `vendor-scoped/` under the `AcquiredComForWooCommerce\Dependencies\` namespace. The folder is generated, so don't edit or commit it.
 
 Mozart isn't installed globally or as a dev dependency. It has its own small Composer project in `tools/mozart/`, with its own lock file, so its dependencies can't clash with the plugin's or with your global Composer packages. `tools/` isn't part of the release.
 

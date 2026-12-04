@@ -8,13 +8,11 @@ parameters:
 		- src/
 	bootstrapFiles:
 		- vendor/autoload.php
-		- src/Dependencies/autoload.php
-	excludePaths:
-		analyse:
-			- src/Dependencies/
+		- vendor-scoped/autoload.php
 	scanFiles:
 		- stubs/acfw-constants.php
 		- stubs/woo-wallet.php
+		- vendor-scoped/DI/functions.php
 		- vendor/php-stubs/woocommerce-stubs/woocommerce-stubs.php
 		- vendor/php-stubs/woocommerce-stubs/woocommerce-packages-stubs.php
 	dynamicConstantNames:

@@ -9,7 +9,7 @@ node_modules/
 
 # Composer
 /vendor
-/src/Dependencies
+/vendor-scoped
 /tools/mozart/vendor
 
 # Compiled assets

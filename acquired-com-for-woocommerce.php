@@ -83,7 +83,7 @@ if ( ! defined( 'ACFW_WC_VERSION' ) ) {
 	$autoload_path = __DIR__ . '/vendor/autoload.php';
 	if ( file_exists( $autoload_path ) && ! class_exists( '\AcquiredComForWooCommerce\Plugin' ) ) {
 		require $autoload_path;
-		require __DIR__ . '/src/Dependencies/autoload.php'; // Scoped dependencies autoloader.
+		require __DIR__ . '/vendor-scoped/autoload.php'; // Scoped dependencies autoloader.
 	}
 
 	/**

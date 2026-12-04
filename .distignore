@@ -3,6 +3,7 @@
 /node_modules
 /stubs
 /tests
+/tools
 /.wordpress-org
 /.editorconfig
 /.eslintrc.json

@@ -26,13 +26,15 @@ use AcquiredComForWooCommerce\Services\ScheduleService;
 use AcquiredComForWooCommerce\Services\TokenService;
 use AcquiredComForWooCommerce\WooCommerce\PaymentGateway;
 use AcquiredComForWooCommerce\WooCommerce\PaymentMethod;
-use DI\ContainerBuilder;
+use AcquiredComForWooCommerce\Dependencies\DI\ContainerBuilder;
 use Automattic\WooCommerce\Utilities\LoggingUtil;
-use function DI\autowire;
+use function AcquiredComForWooCommerce\Dependencies\DI\autowire;
 
 // @codeCoverageIgnoreStart
 
 defined( 'ABSPATH' ) || exit; // Exit if accessed directly.
+
+require_once __DIR__ . '/Dependencies/DI/functions.php'; // The scoped dependencies autoloader doesn't load PHP-DI's functions file.
 
 /**
  * Initialize the container.

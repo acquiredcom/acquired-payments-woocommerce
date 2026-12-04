@@ -8,6 +8,10 @@ parameters:
 		- src/
 	bootstrapFiles:
 		- vendor/autoload.php
+		- src/Dependencies/autoload.php
+	excludePaths:
+		analyse:
+			- src/Dependencies/
 	scanFiles:
 		- stubs/acfw-constants.php
 		- stubs/woo-wallet.php

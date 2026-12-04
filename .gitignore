@@ -9,6 +9,8 @@ node_modules/
 
 # Composer
 /vendor
+/src/Dependencies
+/tools/mozart/vendor
 
 # Compiled assets
 /assets/dist

@@ -6,7 +6,7 @@ Securely accept Cards, Apple Pay & Google Pay on your store using Acquired.com.
 
 ### Requirements
 
-- PHP 8.2+ on the command line (the plugin itself runs on PHP 8.1+)
+- PHP 8.2
 - Composer 2
 - Git (used to apply a patch to Mozart during `composer install`)
 - Node.js 18

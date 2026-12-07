@@ -13,7 +13,7 @@
  * License URI: https://opensource.org/license/mit
  *
  * Requires at least: 7.0
- * Requires PHP:      8.1
+ * Requires PHP:      8.2
  * Requires Plugins:  woocommerce
  *
  * WC requires at least: 8.1
@@ -47,7 +47,7 @@ if ( ! defined( 'ACFW_VERSION' ) ) {
 	define( 'ACFW_VERSION', '2.3.0-beta.3' );
 }
 if ( ! defined( 'ACFW_PHP_VERSION' ) ) {
-	define( 'ACFW_PHP_VERSION', '8.1' );
+	define( 'ACFW_PHP_VERSION', '8.2' );
 }
 if ( ! defined( 'ACFW_WC_VERSION' ) ) {
 	define( 'ACFW_WC_VERSION', '8.1' );

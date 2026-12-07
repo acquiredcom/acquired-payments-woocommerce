@@ -6,6 +6,7 @@
 /tools
 /.wordpress-org
 /.editorconfig
+/.distignore
 /.eslintrc.json
 /.gitattributes
 /.gitignore

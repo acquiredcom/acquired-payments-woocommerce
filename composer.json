@@ -61,7 +61,7 @@
       "@putenv XDEBUG_MODE=coverage",
       "@php ./vendor/bin/phpunit --coverage-html coverage-report"
     ],
-    "create-pot": "wp i18n make-pot . languages/acquired-com-for-woocommerce.pot --domain=acquired-com-for-woocommerce",
+    "create-pot": "wp i18n make-pot . languages/acquired-com-for-woocommerce.pot --domain=acquired-com-for-woocommerce --slug=acquired-payments-gateway-for-woocommerce",
     "scope-dependencies": [
       "@composer --working-dir=tools/mozart install",
       "@php tools/mozart/vendor/bin/mozart compose",

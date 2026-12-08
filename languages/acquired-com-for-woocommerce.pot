@@ -2,36 +2,36 @@
 # This file is distributed under the MIT License.
 msgid ""
 msgstr ""
+"Content-Transfer-Encoding: 8bit\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"MIME-Version: 1.0\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"POT-Creation-Date: 2026-12-08T13:03:43+00:00\n"
 "Project-Id-Version: Acquired.com for WooCommerce 2.3.0-beta.4\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/acquired-payments-gateway-for-woocommerce\n"
-"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
-"Language-Team: LANGUAGE <LL@li.org>\n"
-"MIME-Version: 1.0\n"
-"Content-Type: text/plain; charset=UTF-8\n"
-"Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-12-07T14:48:50+00:00\n"
-"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"X-Generator: WP-CLI 2.12.0\n"
 "X-Domain: acquired-com-for-woocommerce\n"
+"X-Generator: WP-CLI 3.0.1\n"
 
 #. Plugin Name of the plugin
-#: acquired-com-for-woocommerce.php
+#: acquired-com-for-woocommerce.php:3
 msgid "Acquired.com for WooCommerce"
 msgstr ""
 
 #. Description of the plugin
-#: acquired-com-for-woocommerce.php
+#: acquired-com-for-woocommerce.php:4
 #: src/WooCommerce/PaymentGateway.php:47
 msgid "Securely accept Cards, Apple Pay & Google Pay on your store using Acquired.com."
 msgstr ""
 
 #. Author of the plugin
-#: acquired-com-for-woocommerce.php
+#: acquired-com-for-woocommerce.php:6
 msgid "Acquired"
 msgstr ""
 
 #. Author URI of the plugin
-#: acquired-com-for-woocommerce.php
+#: acquired-com-for-woocommerce.php:7
 msgid "https://acquired.com"
 msgstr ""
 

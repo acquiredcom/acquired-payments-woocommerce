@@ -2,7 +2,7 @@
 /**
  * Plugin Name: Acquired.com for WooCommerce
  * Description: Securely accept Cards, Apple Pay & Google Pay on your store using Acquired.com.
- * Version: 2.2.0
+ * Version: 2.3.0
  * Author: Acquired
  * Author URI: https://acquired.com
  *
@@ -13,7 +13,7 @@
  * License URI: https://opensource.org/license/mit
  *
  * Requires at least: 7.0
- * Requires PHP:      8.1
+ * Requires PHP:      8.2
  * Requires Plugins:  woocommerce
  *
  * WC requires at least: 8.1
@@ -44,10 +44,10 @@ if ( ! defined( 'ACFW_PLUGIN_BASENAME' ) ) {
 	define( 'ACFW_PLUGIN_BASENAME', plugin_basename( __FILE__ ) );
 }
 if ( ! defined( 'ACFW_VERSION' ) ) {
-	define( 'ACFW_VERSION', '2.2.0' );
+	define( 'ACFW_VERSION', '2.3.0' );
 }
 if ( ! defined( 'ACFW_PHP_VERSION' ) ) {
-	define( 'ACFW_PHP_VERSION', '8.1' );
+	define( 'ACFW_PHP_VERSION', '8.2' );
 }
 if ( ! defined( 'ACFW_WC_VERSION' ) ) {
 	define( 'ACFW_WC_VERSION', '8.1' );
@@ -83,6 +83,7 @@ if ( ! defined( 'ACFW_WC_VERSION' ) ) {
 	$autoload_path = __DIR__ . '/vendor/autoload.php';
 	if ( file_exists( $autoload_path ) && ! class_exists( '\AcquiredComForWooCommerce\Plugin' ) ) {
 		require $autoload_path;
+		require __DIR__ . '/vendor-scoped/autoload.php'; // Scoped dependencies autoloader.
 	}
 
 	/**

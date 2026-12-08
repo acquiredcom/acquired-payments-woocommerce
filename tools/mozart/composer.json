@@ -1,0 +1,22 @@
+{
+  "require": {
+    "coenjacobs/mozart": "^1.2.3",
+    "cweagans/composer-patches": "^2.0"
+  },
+  "config": {
+    "allow-plugins": {
+      "cweagans/composer-patches": true
+    },
+    "platform": {
+      "php": "8.2"
+    },
+    "sort-packages": true
+  },
+  "extra": {
+    "patches": {
+      "coenjacobs/mozart": {
+        "Fix files-autoloader files skipped on Windows": "patches/mozart-windows-files.patch"
+      }
+    }
+  }
+}

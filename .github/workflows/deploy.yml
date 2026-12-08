@@ -30,6 +30,15 @@ jobs:
       - run: npx mix --production
       - run: rm -fr node_modules
 
+      - name: Setup PHP
+        uses: shivammathur/setup-php@v2
+        with:
+          php-version: '8.2'
+          tools: composer:v2
+
+      - name: Install Composer Dependencies
+        run: composer install --no-dev
+
       - name: Configure SSH
         run: |
           mkdir -p ~/.ssh
@@ -64,9 +73,6 @@ jobs:
 
       - name: Copy Files
         run: scp -r ./* wordpress:~/${{ env.TEMP_DEPLOY_DEST }}
-
-      - name: Install Composer Dependencies
-        run: ssh wordpress 'cd ~/${{ env.TEMP_DEPLOY_DEST }} && composer install --no-dev'
 
       - name: Enable Maintenance Mode
         run: ssh wordpress 'cd public_html && /usr/local/bin/wp maintenance-mode activate'

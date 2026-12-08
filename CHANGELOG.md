@@ -2,6 +2,12 @@
 
 All notable release changes to this project will be documented in this file.
 
+## [2.3.0]
+- Scope the bundled Guzzle and PHP-DI libraries under the plugin's own namespace, so they can't conflict with other plugins that bundle different versions.
+- Require PHP 8.2.
+- Build the scoped dependencies with Mozart and install Composer dependencies in CI before deploying.
+- Set the WordPress.org plugin slug when generating the translation template, so its bug report URL doesn't depend on the plugin folder name.
+
 ## [2.2.0]
 - Confirm order payments with the Acquired.com API when a redirect can't be verified with the signing key (missing, inactive or wrong key), instead of failing the order. An admin notice explains the signing key issue.
 - Show signing key fields only for the selected environment.

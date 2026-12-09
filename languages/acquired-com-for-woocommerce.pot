@@ -2,61 +2,66 @@
 # This file is distributed under the MIT License.
 msgid ""
 msgstr ""
-"Project-Id-Version: Acquired.com for WooCommerce 2.2.0\n"
-"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/acquired-com-for-woocommerce\n"
-"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
-"Language-Team: LANGUAGE <LL@li.org>\n"
-"MIME-Version: 1.0\n"
-"Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-11-16T13:16:40+00:00\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"MIME-Version: 1.0\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"X-Generator: WP-CLI 2.11.0\n"
+"POT-Creation-Date: 2026-12-08T13:06:24+00:00\n"
+"Project-Id-Version: Acquired.com for WooCommerce 2.3.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/acquired-payments-gateway-for-woocommerce\n"
 "X-Domain: acquired-com-for-woocommerce\n"
+"X-Generator: WP-CLI 3.0.1\n"
 
 #. Plugin Name of the plugin
-#: acquired-com-for-woocommerce.php
+#: acquired-com-for-woocommerce.php:3
 msgid "Acquired.com for WooCommerce"
 msgstr ""
 
 #. Description of the plugin
-#: acquired-com-for-woocommerce.php
+#: acquired-com-for-woocommerce.php:4
 #: src/WooCommerce/PaymentGateway.php:47
 msgid "Securely accept Cards, Apple Pay & Google Pay on your store using Acquired.com."
 msgstr ""
 
 #. Author of the plugin
-#: acquired-com-for-woocommerce.php
+#: acquired-com-for-woocommerce.php:6
 msgid "Acquired"
 msgstr ""
 
 #. Author URI of the plugin
-#: acquired-com-for-woocommerce.php
+#: acquired-com-for-woocommerce.php:7
 msgid "https://acquired.com"
 msgstr ""
 
 #. translators: %s: Required PHP version
 #: acquired-com-for-woocommerce.php:70
+#, php-format
 msgid "Acquired.com for WooCommerce requires PHP version %s or higher. Please upgrade your PHP version."
 msgstr ""
 
 #. translators: %s is URL link.
-#: acquired-com-for-woocommerce.php:103
+#: acquired-com-for-woocommerce.php:104
+#, php-format
 msgid "Acquired.com for WooCommerce requires WooCommerce to be installed and active. You can download %s here."
 msgstr ""
 
 #. translators: %s: Required WooCommerce version
-#: acquired-com-for-woocommerce.php:122
+#: acquired-com-for-woocommerce.php:123
+#, php-format
 msgid "Acquired.com for WooCommerce requires WooCommerce version %s or higher. Please upgrade your WooCommerce version."
 msgstr ""
 
 #. translators: %s is error title.
 #: src/Api/Response/Response.php:154
+#, php-format
 msgid "Error message: \"%s\"."
 msgstr ""
 
 #. translators: %s is invalid parameters.
 #: src/Api/Response/Response.php:159
+#, php-format
 msgid " Invalid parameters: \"%s\"."
 msgstr ""
 
@@ -90,31 +95,37 @@ msgstr ""
 
 #. translators: %1$s is the opening <a> tag, %2$s is the closing </a> tag.
 #: src/Services/AdminService.php:199
+#, php-format
 msgid "Acquired.com for WooCommerce is not fully configured. Please enter your API credentials %1$sin the settings page%2$s."
 msgstr ""
 
 #. translators: %1$s is the opening <a> tag, %2$s is the closing </a> tag.
 #: src/Services/AdminService.php:202
-msgid "Your API credentials and configuration are incorrect or incomplete. You are receiving a 401 response. Please check that your API credentials are correct %1$sin the settings page%2$s and that you have whitelisted your IP address within the Acquired Hub. To get your IP address contact your hosting provider."
+#, php-format
+msgid "Your API credentials and configuration are incorrect or incomplete. Please check that your API credentials are correct %1$sin the settings page%2$s and that you have whitelisted your IP address within the Acquired Hub. To get your IP address contact your hosting provider."
 msgstr ""
 
 #. translators: %1$s is the opening <a> tag, %2$s is the closing </a> tag.
 #: src/Services/AdminService.php:211
+#, php-format
 msgid "Acquired.com sent a redirect without a hash, so it couldn't be verified. Activate a signing key in the Acquired Hub and enter it %1$sin the settings page%2$s. Until then, payment status is checked with the Acquired.com API."
 msgstr ""
 
 #. translators: %1$s is the opening <a> tag, %2$s is the closing </a> tag.
 #: src/Services/AdminService.php:213
+#, php-format
 msgid "Acquired.com is signing redirects with a different key than the signing key %1$sin the settings page%2$s. Check that the signing key is activated in the Acquired Hub. Until then, payment status is checked with the Acquired.com API."
 msgstr ""
 
 #. translators: %1$s is the opening <a> tag, %2$s is the closing </a> tag.
 #: src/Services/AdminService.php:215
+#, php-format
 msgid "Acquired.com is signing redirects with a signing key that isn't added to the plugin. Add your signing key from the Acquired Hub %1$sin the settings page%2$s. Until then, payment status is checked with the Acquired.com API."
 msgstr ""
 
 #. translators: %1$s is the opening <a> tag, %2$s is the closing </a> tag.
 #: src/Services/AdminService.php:217
+#, php-format
 msgid "Redirects from Acquired.com don't match the signing key %1$sin the settings page%2$s. Check the key for typos and that it belongs to the selected environment. Until then, payment status is checked with the Acquired.com API."
 msgstr ""
 
@@ -137,146 +148,163 @@ msgstr ""
 
 #. translators: %1$s is transaction ID, %2$s is payment method ID.
 #: src/Services/OrderService.php:330
+#, php-format
 msgid "Transaction (ID: %1$s) payment method: \"%2$s\"."
 msgstr ""
 
 #. translators: %1$s is transaction ID, %2$s is transaction decline reason.
 #: src/Services/OrderService.php:343
+#, php-format
 msgid "Transaction (ID: %1$s) decline reason: \"%2$s\"."
 msgstr ""
 
 #. translators: %s is transaction ID.
 #: src/Services/OrderService.php:438
+#, php-format
 msgid "Payment authorised. Transaction ID: %s."
 msgstr ""
 
 #. translators: %s is transaction ID.
 #: src/Services/OrderService.php:451
+#, php-format
 msgid "Payment successful. Transaction ID: %s."
 msgstr ""
 
 #. translators: %s is transaction ID.
 #: src/Services/OrderService.php:465
+#, php-format
 msgid "Bank payment executed. Transaction ID: %s."
 msgstr ""
 
 #. translators: %1$s is order status, %2$s is transaction ID.
 #: src/Services/OrderService.php:478
+#, php-format
 msgid "Payment failed with status \"%1$s\". Transaction ID: %2$s."
 msgstr ""
 
 #. translators: %s is data type.
 #: src/Services/OrderService.php:496
+#, php-format
 msgid "Order processed successfully from incoming %s data."
 msgstr ""
 
-#: src/Services/OrderService.php:626
+#: src/Services/OrderService.php:633
 msgid "Redirect data from Acquired.com couldn't be verified with the signing key. Payment status checked with the Acquired.com API."
 msgstr ""
 
-#: src/Services/OrderService.php:632
+#: src/Services/OrderService.php:639
 msgid "Payment status checked with Acquired.com. No successful payment found."
 msgstr ""
 
-#: src/Services/OrderService.php:664
+#: src/Services/OrderService.php:671
 msgid "Payment capture failed. Capture initiated for an order that can't be captured."
 msgstr ""
 
 #. translators: %s is transaction ID.
-#: src/Services/OrderService.php:687
+#: src/Services/OrderService.php:694
+#, php-format
 msgid "Payment captured successfully. Transaction ID: %s."
 msgstr ""
 
 #. translators: %1$s is capture status, %2$s is transaction ID.
-#: src/Services/OrderService.php:699
+#: src/Services/OrderService.php:706
+#, php-format
 msgid "Payment capture declined with status \"%1$s\". Transaction ID: %2$s."
 msgstr ""
 
 #. translators: %s is transaction ID.
-#: src/Services/OrderService.php:708
+#: src/Services/OrderService.php:715
+#, php-format
 msgid "Payment capture failed. Transaction ID: %s."
 msgstr ""
 
-#: src/Services/OrderService.php:752
+#: src/Services/OrderService.php:759
 msgid "Order cancellation failed. Cancellation initiated for an order that can't be cancelled."
 msgstr ""
 
-#: src/Services/OrderService.php:759
+#: src/Services/OrderService.php:766
 msgid "Order cancellation failed. Captured orders can be cancelled the next day."
 msgstr ""
 
 #. translators: %s is transaction ID.
-#: src/Services/OrderService.php:784
+#: src/Services/OrderService.php:791
+#, php-format
 msgid "Order cancelled successfully. Transaction ID: %s."
 msgstr ""
 
 #. translators: %1$s is cancellation status, %2$s is transaction ID.
-#: src/Services/OrderService.php:794
+#: src/Services/OrderService.php:801
+#, php-format
 msgid "Order cancellation declined with status \"%1$s\". Transaction ID: %2$s."
 msgstr ""
 
 #. translators: %s is transaction ID.
-#: src/Services/OrderService.php:803
+#: src/Services/OrderService.php:810
+#, php-format
 msgid "Order cancellation failed. Transaction ID: %s."
 msgstr ""
 
-#: src/Services/OrderService.php:840
+#: src/Services/OrderService.php:847
 msgid "Transaction is not in \"success\" or \"settled\" status."
 msgstr ""
 
-#: src/Services/OrderService.php:844
+#: src/Services/OrderService.php:851
 msgid "Transaction has already been fully refunded."
 msgstr ""
 
-#: src/Services/OrderService.php:848
+#: src/Services/OrderService.php:855
 msgid "Order has already been cancelled."
 msgstr ""
 
-#: src/Services/OrderService.php:852
+#: src/Services/OrderService.php:859
 msgid "Captured orders can be refunded the next day."
 msgstr ""
 
-#: src/Services/OrderService.php:872
+#: src/Services/OrderService.php:879
 msgid "Partial refunds are only available on the next day."
 msgstr ""
 
-#: src/Services/OrderService.php:899
+#: src/Services/OrderService.php:906
 msgid "Payment refund failed."
 msgstr ""
 
 #. translators: %1$s is refund amount, %2$s is order total.
-#: src/Services/OrderService.php:913
+#: src/Services/OrderService.php:920
+#, php-format
 msgid "Payment refund failed. Refund amount \"%1$s\" is greater than order total \"%2$s\"."
 msgstr ""
 
 #. translators: %1$s is the refund amount, %2$s is transaction ID, %3$s is refund transaction ID.
-#: src/Services/OrderService.php:943
+#: src/Services/OrderService.php:950
+#, php-format
 msgid "Payment refunded successfully. Refund amount: %1$s. Transaction ID: %2$s. Refund transaction ID: %3$s."
 msgstr ""
 
 #. translators: %1$s is refund status, %2$s is the refund amount, %3$s is transaction ID.
-#: src/Services/OrderService.php:954
+#: src/Services/OrderService.php:961
+#, php-format
 msgid "Payment refund declined with status \"%1$s\". Refund amount: %2$s. Transaction ID: %3$s."
 msgstr ""
 
 #. translators: %s is transaction ID.
-#: src/Services/OrderService.php:964
+#: src/Services/OrderService.php:971
+#, php-format
 msgid "Payment refund failed. Transaction ID: %s."
 msgstr ""
 
-#: src/Services/OrderService.php:994
+#: src/Services/OrderService.php:1001
 msgid "Payment refund failed. Check order notes for more details."
 msgstr ""
 
-#: src/Services/OrderService.php:1013
+#: src/Services/OrderService.php:1020
 msgid "Your payment was blocked."
 msgstr ""
 
-#: src/Services/OrderService.php:1017
+#: src/Services/OrderService.php:1024
 msgid "Your payment has been declined due to failed authentication with your bank."
 msgstr ""
 
-#: src/Services/OrderService.php:1019
+#: src/Services/OrderService.php:1026
 msgid "Your payment was declined."
 msgstr ""
 
@@ -360,6 +388,7 @@ msgstr ""
 #. translators: %s is the Acquired hub link.
 #: src/Services/SettingsService.php:439
 #: src/Services/SettingsService.php:446
+#, php-format
 msgid "You can find your Company-Id in your %s account. Login to the Acquired Hub -> Go to SETTINGS -> Go to REFERENCES IDS -> Retrieve your Company-Id."
 msgstr ""
 
@@ -381,6 +410,7 @@ msgstr ""
 
 #. translators: %s is the Acquired hub link.
 #: src/Services/SettingsService.php:452
+#, php-format
 msgid "You can find your API credentials in your %s account. Login to the Acquired Hub -> Go to SETTINGS -> Go to API ACCESS -> Retrieve your credentials."
 msgstr ""
 
@@ -486,6 +516,7 @@ msgstr ""
 
 #. translators: %s is the path to log file.
 #: src/Services/SettingsService.php:533
+#, php-format
 msgid "Log events, stored in %s."
 msgstr ""
 
@@ -499,6 +530,7 @@ msgstr ""
 
 #. translators: %s is the Acquired hub link.
 #: src/Services/SettingsService.php:545
+#, php-format
 msgid "For this feature to work you also have to enable this in your %s account."
 msgstr ""
 
@@ -592,6 +624,7 @@ msgstr ""
 
 #. translators: %s is the Acquired hub link.
 #: src/Services/SettingsService.php:602
+#, php-format
 msgid "Webhook URL for card update notifications for saved payment methods. Copy this value to your %s account."
 msgstr ""
 
@@ -630,6 +663,7 @@ msgstr ""
 
 #. translators: %s is a link to the list of test cards.
 #: src/WooCommerce/PaymentGateway.php:158
+#, php-format
 msgid "Staging mode is enabled. For test card numbers visit %s."
 msgstr ""
 
@@ -647,21 +681,25 @@ msgstr ""
 
 #. translators: %1$s is the field title, %2$s are the field options.
 #: src/WooCommerce/PaymentGateway.php:432
+#, php-format
 msgid "Invalid value for \"%1$s\" field. Accepted values are: %2$s."
 msgstr ""
 
 #. translators: %s is the field title.
 #: src/WooCommerce/PaymentGateway.php:451
+#, php-format
 msgid "Invalid value for \"%s\" field. Field value has to be URL."
 msgstr ""
 
 #. translators: %s is the field title.
 #: src/WooCommerce/PaymentGateway.php:471
+#, php-format
 msgid "Invalid value for \"%s\". Field can't be empty and must contain only letters, numbers, spaces, hyphens and be between 1-18 characters."
 msgstr ""
 
 #. translators: %s is the field title.
 #: src/WooCommerce/PaymentGateway.php:491
+#, php-format
 msgid "Invalid format for \"%s\" field."
 msgstr ""
 

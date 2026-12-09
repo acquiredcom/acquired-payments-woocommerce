@@ -23,7 +23,7 @@
     ]
   },
   "require": {
-    "php": "^8.1",
+    "php": "^8.2",
     "guzzlehttp/guzzle": "^7.16.1",
     "php-di/php-di": "^7.1"
   },
@@ -61,6 +61,24 @@
       "@putenv XDEBUG_MODE=coverage",
       "@php ./vendor/bin/phpunit --coverage-html coverage-report"
     ],
-    "create-pot": "wp i18n make-pot . languages/acquired-com-for-woocommerce.pot --domain=acquired-com-for-woocommerce"
+    "create-pot": "wp i18n make-pot . languages/acquired-com-for-woocommerce.pot --domain=acquired-com-for-woocommerce --slug=acquired-payments-gateway-for-woocommerce",
+    "scope-dependencies": [
+      "@composer --working-dir=tools/mozart install",
+      "@php tools/mozart/vendor/bin/mozart compose",
+      "@composer dump-autoload"
+    ],
+    "post-install-cmd": "@scope-dependencies",
+    "post-update-cmd": "@scope-dependencies"
+  },
+  "extra": {
+    "mozart": {
+      "dep_namespace": "AcquiredComForWooCommerce\\Dependencies\\",
+      "dep_directory": "/vendor-scoped/",
+      "classmap_directory": "/vendor-scoped/classes/",
+      "packages": [
+        "guzzlehttp/guzzle",
+        "php-di/php-di"
+      ]
+    }
   }
 }

@@ -20,8 +20,8 @@ use AcquiredComForWooCommerce\Api\Response\TransactionCapture;
 use AcquiredComForWooCommerce\Api\Response\TransactionRefund;
 use AcquiredComForWooCommerce\Api\Response\TransactionCancel;
 use AcquiredComForWooCommerce\Api\Response\TransactionList;
-use GuzzleHttp\Client;
-use GuzzleHttp\Exception\RequestException;
+use AcquiredComForWooCommerce\Dependencies\GuzzleHttp\Client;
+use AcquiredComForWooCommerce\Dependencies\GuzzleHttp\Exception\RequestException;
 use Exception;
 
 defined( 'ABSPATH' ) || exit; // Exit if accessed directly.

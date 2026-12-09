@@ -7,8 +7,8 @@ declare( strict_types = 1 );
 
 namespace AcquiredComForWooCommerce\Api\Response;
 
-use Psr\Http\Message\ResponseInterface;
-use GuzzleHttp\Exception\RequestException;
+use AcquiredComForWooCommerce\Dependencies\Psr\Http\Message\ResponseInterface;
+use AcquiredComForWooCommerce\Dependencies\GuzzleHttp\Exception\RequestException;
 use Exception;
 use DateTime;
 

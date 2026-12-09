@@ -1,0 +1,15 @@
+diff --git a/src/Config/Files.php b/src/Config/Files.php
+--- a/src/Config/Files.php
++++ b/src/Config/Files.php
+@@ -63,9 +63,9 @@ class Files extends AbstractAutoloader
+             foreach ($files as $foundFile) {
+                 // Verify this is the exact file we're looking for (not just matching the basename)
+                 $relativePath = str_replace(
+-                    $sourcePath . DIRECTORY_SEPARATOR,
++                    str_replace(DIRECTORY_SEPARATOR, '/', $sourcePath) . '/',
+                     '',
+-                    $foundFile->getRealPath()
++                    str_replace(DIRECTORY_SEPARATOR, '/', $foundFile->getRealPath())
+                 );
+                 $relativePath = str_replace(DIRECTORY_SEPARATOR, '/', $relativePath);
+                 $expectedPath = str_replace(DIRECTORY_SEPARATOR, '/', $file);

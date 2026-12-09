@@ -2,7 +2,7 @@
 /**
  * Plugin Name: Acquired.com for WooCommerce
  * Description: Securely accept Cards, Apple Pay & Google Pay on your store using Acquired.com.
- * Version: 2.0.0
+ * Version: 2.3.0
  * Author: Acquired
  * Author URI: https://acquired.com
  *
@@ -12,12 +12,12 @@
  * License:     MIT License
  * License URI: https://opensource.org/license/mit
  *
- * Requires at least: 6.5
- * Requires PHP:      8.1
+ * Requires at least: 7.0
+ * Requires PHP:      8.2
  * Requires Plugins:  woocommerce
  *
  * WC requires at least: 8.1
- * WC tested up to:      10.2.2
+ * WC tested up to:      11.3.0
  */
 
 declare( strict_types = 1 );
@@ -44,10 +44,10 @@ if ( ! defined( 'ACFW_PLUGIN_BASENAME' ) ) {
 	define( 'ACFW_PLUGIN_BASENAME', plugin_basename( __FILE__ ) );
 }
 if ( ! defined( 'ACFW_VERSION' ) ) {
-	define( 'ACFW_VERSION', '2.0.0' );
+	define( 'ACFW_VERSION', '2.3.0' );
 }
 if ( ! defined( 'ACFW_PHP_VERSION' ) ) {
-	define( 'ACFW_PHP_VERSION', '8.1' );
+	define( 'ACFW_PHP_VERSION', '8.2' );
 }
 if ( ! defined( 'ACFW_WC_VERSION' ) ) {
 	define( 'ACFW_WC_VERSION', '8.1' );
@@ -83,12 +83,15 @@ if ( ! defined( 'ACFW_WC_VERSION' ) ) {
 	$autoload_path = __DIR__ . '/vendor/autoload.php';
 	if ( file_exists( $autoload_path ) && ! class_exists( '\AcquiredComForWooCommerce\Plugin' ) ) {
 		require $autoload_path;
+		require __DIR__ . '/vendor-scoped/autoload.php'; // Scoped dependencies autoloader.
 	}
 
 	/**
 	 * Initialization.
+	 *
+	 * @return void
 	 */
-	function init() : void {
+	function init(): void {
 		/**
 		 * Check if WooCommerce is active.
 		 */
@@ -116,7 +119,7 @@ if ( ! defined( 'ACFW_WC_VERSION' ) ) {
 				function() {
 					wp_admin_notice(
 						sprintf(
-							/* translators: %s: Required PHP version */
+							/* translators: %s: Required WooCommerce version */
 							esc_html__( 'Acquired.com for WooCommerce requires WooCommerce version %s or higher. Please upgrade your WooCommerce version.', 'acquired-com-for-woocommerce' ),
 							ACFW_WC_VERSION
 						),

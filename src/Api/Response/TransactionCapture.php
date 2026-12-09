@@ -7,6 +7,10 @@ declare( strict_types = 1 );
 
 namespace AcquiredComForWooCommerce\Api\Response;
 
+use AcquiredComForWooCommerce\Dependencies\Psr\Http\Message\ResponseInterface;
+use AcquiredComForWooCommerce\Dependencies\GuzzleHttp\Exception\RequestException;
+use Exception;
+
 defined( 'ABSPATH' ) || exit; // Exit if accessed directly.
 
 /**
@@ -20,7 +24,7 @@ class TransactionCapture extends TransactionAction {
 	 *
 	 * @return bool
 	 */
-	public function is_captured() : bool {
+	public function is_captured(): bool {
 		return $this->action_is_successful();
 	}
 }

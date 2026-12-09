@@ -40,13 +40,16 @@ jobs:
             -x ".git/*" \
             -x ".github/*" \
             -x "node_modules/*" \
+            -x "stubs/*" \
             -x "tests/*" \
+            -x "tools/*" \
             -x ".wordpress-org/*" \
             -x ".editorconfig" \
             -x ".distignore" \
             -x ".eslintrc.json" \
             -x ".gitattributes" \
             -x ".gitignore" \
+            -x "AGENTS.md" \
             -x "CHANGELOG.md" \
             -x "composer.json" \
             -x "composer.lock" \
@@ -54,6 +57,7 @@ jobs:
             -x "package-lock.json" \
             -x "patchwork.json" \
             -x "phpcs.xml" \
+            -x "phpstan.neon" \
             -x "phpunit.xml" \
             -x "README.md" \
             -x "webpack.mix.js"

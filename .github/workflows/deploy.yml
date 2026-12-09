@@ -39,6 +39,10 @@ jobs:
       - name: Install Composer Dependencies
         run: composer install --no-dev
 
+      # The Mozart package ships broken symlinks that make `scp -r` fail.
+      # The server does not need the build tools.
+      - run: rm -fr tools
+
       - name: Configure SSH
         run: |
           mkdir -p ~/.ssh

@@ -42,6 +42,7 @@ jobs:
             -x "node_modules/*" \
             -x "stubs/*" \
             -x "tests/*" \
+            -x "tools/*" \
             -x ".wordpress-org/*" \
             -x ".editorconfig" \
             -x ".distignore" \

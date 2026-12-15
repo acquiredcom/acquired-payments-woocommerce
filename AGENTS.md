@@ -2,15 +2,15 @@
 
 ## Commands
 
-| Task | Command |
-|---|---|
-| PHP lint (WPCS) | `composer lint` |
-| PHP lint, auto-fix | `composer fix` |
-| Static analysis | `composer analyse` |
-| Unit tests | `composer test` |
-| JS lint | `npm run lint:js` |
-| Build JS | `npx mix --production` |
-| Translation template | `composer create-pot` |
+| Task                 | Command                |
+|----------------------|------------------------|
+| PHP lint (WPCS)      | `composer lint`        |
+| PHP lint, auto-fix   | `composer fix`         |
+| Static analysis      | `composer analyse`     |
+| Unit tests           | `composer test`        |
+| JS lint              | `npm run lint:js`      |
+| Build JS             | `npx mix --production` |
+| Translation template | `composer create-pot`  |
 
 CI (`.github/workflows/lint-and-test.yml`) runs JS lint, PHP lint and PHP tests on pushes and PRs to `main` and `staging`. PHPStan isn't in CI yet.
 
@@ -54,6 +54,16 @@ CI (`.github/workflows/lint-and-test.yml`) runs JS lint, PHP lint and PHP tests 
 
 - Update Composer and npm dependencies within their current major version only. Don't change a constraint to a new major version.
 - After `composer update`, run `composer bump` so `composer.json` matches the installed versions.
+
+## Scoped dependencies
+
+- Mozart scopes Guzzle and PHP-DI (and their dependencies) into `vendor-scoped/` under `AcquiredComForWooCommerce\Dependencies\`. The `scope-dependencies` Composer script runs on `composer install` and `composer update`: it installs `tools/mozart/`, runs Mozart, then `composer dump-autoload`.
+- `vendor-scoped/` is generated and gitignored. Don't edit it. It's excluded from PHPCS. The plugin, PHPStan and the tests load `vendor-scoped/autoload.php` after `vendor/autoload.php`.
+- Import dependencies by their scoped namespace: `use AcquiredComForWooCommerce\Dependencies\GuzzleHttp\Client;`.
+- Mozart lives in its own Composer project, `tools/mozart/`, never in the plugin's `composer.json` (not even `require-dev`) or as a global install. Update it with `composer --working-dir=tools/mozart update` and commit its lock file. `tools/` is in `.distignore`, the `zip -x` list and `phpcs.xml`.
+- `tools/mozart/patches/mozart-windows-files.patch` fixes a Mozart 1.2.3 bug that skips function files on Windows. composer-patches applies it on install (it needs Git). Remove it once a Mozart release fixes the bug.
+- A new library the plugin uses (not a dev tool like PHPUnit) goes in `require` and in `extra.mozart.packages`. A library missing from `extra.mozart.packages` isn't scoped.
+- Mozart's autoloader doesn't load function files inside a package's PSR-4 folder. PHP-DI's `DI/functions.php` is required in `src/bootstrap.php`.
 
 ## Releases
 

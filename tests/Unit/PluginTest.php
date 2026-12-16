@@ -226,6 +226,6 @@ class PluginTest extends TestCase {
 		// Test the method.
 		$result = $this->test_class->add_settings_link( [] );
 		$this->assertArrayHasKey( 'settings', $result );
-		$this->assertEquals( '<a href="https://example.com/wp-admin/admin.php?page=wc-settings&tab=checkout&section=acfw" aria-label="View Acquired.com for WooCommerce settings">Settings</a>', $result['settings'] );
+		$this->assertEquals( '<a href="https://example.com/wp-admin/admin.php?page=wc-settings&tab=checkout&section=acfw" aria-label="View Acquired for WooCommerce settings">Settings</a>', $result['settings'] );
 	}
 }

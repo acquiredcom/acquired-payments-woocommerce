@@ -121,7 +121,7 @@ final class Plugin {
 		$links['settings'] = sprintf(
 			'<a href="%s" aria-label="%s">%s</a>',
 			esc_url( $this->container->get( SettingsService::class )->get_admin_settings_url() ),
-			esc_attr__( 'View Acquired.com for WooCommerce settings', 'acquired-com-for-woocommerce' ),
+			esc_attr__( 'View Acquired for WooCommerce settings', 'acquired-com-for-woocommerce' ),
 			esc_html__( 'Settings', 'acquired-com-for-woocommerce' )
 		);
 

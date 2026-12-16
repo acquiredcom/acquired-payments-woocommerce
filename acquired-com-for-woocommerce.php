@@ -1,6 +1,6 @@
 <?php
 /**
- * Plugin Name: Acquired.com for WooCommerce
+ * Plugin Name: Acquired for WooCommerce
  * Description: Securely accept Cards, Apple Pay & Google Pay on your store using Acquired.com.
  * Version: 2.3.0
  * Author: Acquired

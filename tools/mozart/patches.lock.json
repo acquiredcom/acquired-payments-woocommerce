@@ -1,0 +1,17 @@
+{
+    "_hash": "a87195afade92511a06a17f030660f2e9fc29260beeaafcb03c7799cf4b688c3",
+    "patches": {
+        "coenjacobs/mozart": [
+            {
+                "package": "coenjacobs/mozart",
+                "description": "Fix files-autoloader files skipped on Windows",
+                "url": "patches/mozart-windows-files.patch",
+                "sha256": "d9ebf0a63dc8ed1055ab61ed29f7c884de082318cd95472c21e8338aa50f59a9",
+                "depth": 1,
+                "extra": {
+                    "provenance": "root"
+                }
+            }
+        ]
+    }
+}
